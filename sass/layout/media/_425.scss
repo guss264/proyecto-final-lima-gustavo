@@ -1,0 +1,10 @@
+
+@media (max-width: 425px) {
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+
+  .servicios-grid {
+    grid-template-columns: 1fr;
+  }
+}

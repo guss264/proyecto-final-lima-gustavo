@@ -1,0 +1,19 @@
+//  IMPORTS PRINCIPALES
+
+// UTILITIES
+@import 'utilities/variables';
+
+// BASE
+@import 'base/reset';
+@import 'base/tipographies';
+
+// LAYOUT
+@import 'layout/header';
+@import 'layout/footer';
+@import 'layout/main';
+@import 'layout/media/320';
+@import 'layout/media/425';
+@import 'layout/media/768';
+
+// COMPONENTS
+@import 'components/cards';

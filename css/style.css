@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: #121212;
+  color: #f2f2f2;
+}
+
+.header {
+  background-color: #0f0f0f;
+}
+.header .navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 0;
+}
+.header .navbar .logo {
+  color: #ff4655;
+  font-weight: bold;
+  font-size: 1.5rem;
+  text-decoration: none;
+}
+.header .navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+.header .navbar .nav-links li {
+  margin-left: 2rem;
+}
+.header .navbar .nav-links li a {
+  color: #f2f2f2;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.header .navbar .nav-links li a.active {
+  color: #ff4655;
+}
+.header .navbar .nav-links li a:hover {
+  color: #00a9e0;
+  transform: scale(1.05);
+}
+
+.hero-banner, .about-hero, .services-hero {
+  position: relative;
+}
+.hero-banner img, .about-hero img, .services-hero img {
+  width: 100%;
+  height: 50vh;
+  object-fit: cover;
+  filter: brightness(0.6);
+}
+.hero-banner .hero-text, .about-hero .hero-text, .services-hero .hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  color: #ff4655;
+}
+.hero-banner .hero-text h1, .about-hero .hero-text h1, .services-hero .hero-text h1 {
+  font-size: 3rem;
+  animation: fadeInDown 1s ease forwards;
+}
+.hero-banner .hero-text p, .about-hero .hero-text p, .services-hero .hero-text p {
+  font-size: 1.2rem;
+  margin-top: 1rem;
+  animation: fadeInUp 1s ease forwards;
+}
+.hero-banner .hero-text .btn-primary, .about-hero .hero-text .btn-primary, .services-hero .hero-text .btn-primary {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 1rem 2rem;
+  background-color: #ff4655;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: all 0.3s ease;
+}
+.hero-banner .hero-text .btn-primary:hover, .about-hero .hero-text .btn-primary:hover, .services-hero .hero-text .btn-primary:hover {
+  background-color: #00a9e0;
+  transform: scale(1.05);
+}
+
+@keyframes fadeInDown {
+  0% {
+    opacity: 0;
+    transform: translateY(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.agentes-grid, .services-grid, .gallery-grid, .about-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  margin-top: 2rem;
+}
+.agentes-grid .agente-card, .agentes-grid .service-card, .agentes-grid .gallery-card, .agentes-grid .team-member, .services-grid .agente-card, .services-grid .service-card, .services-grid .gallery-card, .services-grid .team-member, .gallery-grid .agente-card, .gallery-grid .service-card, .gallery-grid .gallery-card, .gallery-grid .team-member, .about-grid .agente-card, .about-grid .service-card, .about-grid .gallery-card, .about-grid .team-member {
+  background-color: #0f0f0f;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.agentes-grid .agente-card:hover, .agentes-grid .service-card:hover, .agentes-grid .gallery-card:hover, .agentes-grid .team-member:hover, .services-grid .agente-card:hover, .services-grid .service-card:hover, .services-grid .gallery-card:hover, .services-grid .team-member:hover, .gallery-grid .agente-card:hover, .gallery-grid .service-card:hover, .gallery-grid .gallery-card:hover, .gallery-grid .team-member:hover, .about-grid .agente-card:hover, .about-grid .service-card:hover, .about-grid .gallery-card:hover, .about-grid .team-member:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+.agentes-grid .agente-card img, .agentes-grid .service-card img, .agentes-grid .gallery-card img, .agentes-grid .team-member img, .services-grid .agente-card img, .services-grid .service-card img, .services-grid .gallery-card img, .services-grid .team-member img, .gallery-grid .agente-card img, .gallery-grid .service-card img, .gallery-grid .gallery-card img, .gallery-grid .team-member img, .about-grid .agente-card img, .about-grid .service-card img, .about-grid .gallery-card img, .about-grid .team-member img {
+  width: 80%;
+  max-width: 180px;
+  height: auto;
+  border-radius: 5px;
+  margin: 0 auto 1rem auto;
+  display: block;
+  object-fit: cover;
+}
+.agentes-grid .agente-card h3, .agentes-grid .service-card h3, .agentes-grid .gallery-card h3, .agentes-grid .team-member h3, .services-grid .agente-card h3, .services-grid .service-card h3, .services-grid .gallery-card h3, .services-grid .team-member h3, .gallery-grid .agente-card h3, .gallery-grid .service-card h3, .gallery-grid .gallery-card h3, .gallery-grid .team-member h3, .about-grid .agente-card h3, .about-grid .service-card h3, .about-grid .gallery-card h3, .about-grid .team-member h3 {
+  color: #ff4655;
+  margin-bottom: 0.5rem;
+}
+.agentes-grid .agente-card p, .agentes-grid .service-card p, .agentes-grid .gallery-card p, .agentes-grid .team-member p, .services-grid .agente-card p, .services-grid .service-card p, .services-grid .gallery-card p, .services-grid .team-member p, .gallery-grid .agente-card p, .gallery-grid .service-card p, .gallery-grid .gallery-card p, .gallery-grid .team-member p, .about-grid .agente-card p, .about-grid .service-card p, .about-grid .gallery-card p, .about-grid .team-member p {
+  color: #f2f2f2;
+}
+
+.footer {
+  background-color: #0f0f0f;
+  text-align: center;
+  padding: 1rem;
+}
+.footer p {
+  color: #f2f2f2;
+}
+
+@media (max-width: 1024px) {
+  .agentes-grid, .services-grid, .gallery-grid, .about-grid {
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  }
+}
+@media (max-width: 768px) {
+  .hero-banner .hero-text h1,
+  .about-hero .hero-text h1,
+  .services-hero .hero-text h1 {
+    font-size: 2rem;
+  }
+  .hero-banner .hero-text p,
+  .about-hero .hero-text p,
+  .services-hero .hero-text p {
+    font-size: 1rem;
+  }
+  .nav-links {
+    flex-direction: column;
+  }
+  .nav-links li {
+    margin: 0.5rem 0;
+  }
+  .btn-primary {
+    width: 100%;
+    text-align: center;
+  }
+  .agente-card img,
+  .service-card img,
+  .gallery-card img,
+  .team-member img {
+    width: 70%;
+    max-width: 150px;
+  }
+}
+@media (max-width: 480px) {
+  .agente-card img,
+  .service-card img,
+  .gallery-card img,
+  .team-member img {
+    width: 60%;
+    max-width: 120px;
+  }
+}
+
+/*# sourceMappingURL=style.css.map */

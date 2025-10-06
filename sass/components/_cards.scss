@@ -1,0 +1,22 @@
+// 🃏 TARJETAS REUTILIZABLES
+.card {
+  background-color: $dark-gray;
+  border-radius: 12px;
+  padding: 1.5rem;
+  box-shadow: $shadow;
+  transition: $transition;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(255, 70, 85, 0.5);
+  }
+
+  h3 {
+    color: $primary-color;
+    margin-bottom: 1rem;
+  }
+
+  p {
+    color: #ccc;
+  }
+}
